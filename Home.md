@@ -5,7 +5,6 @@ Mit diesem Projekt kann der ftDuino an den fischertechnik TX oder TXT Controller
 Auf den ftDuino muss der Sketch aus Arduino/ftDuino eingespielt werden.
 
 Für RoboPro gibt es in RoboPro ein paar Files:
-- ftduino.rpp ist die eigentliche Lib, kann bislang input_get, output_set und motor_set
+- ftduino.rpp ist die eigentliche Lib, sie bildet alle Funktionen der ftDuino.h von Till Harbaum ab,
 - ftduino_const.rpp sind die Konstanten für die Ports I1..I8, O1..O8, M1..M4 und die Modi OFF, HI, LO, LEFT, RIGHT, BRAKE
-- LampTimer.rpp ist das gleichnamige Beispiel aus dem ftDuino Manual, aber in RoboPro.
-- notaus.rpp ist das gleichnamige Beispiel aus dem ftDuino Manual, aber in RoboPro.
+- ftduinoX.rpp ist ein Set einfacher Funktionen um den ftDuino zu steuern. Kann weniger als ftduino.rpp, ist aber in den meisten Fällen ausreichend und besser zu Bedienen.
